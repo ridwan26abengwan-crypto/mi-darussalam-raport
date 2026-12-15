@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 340" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#022c22"/>
+      <stop offset="50%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#115e59"/>
+    </linearGradient>
+    <radialGradient id="sunHalo" cx="78%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#064e3b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="islamicGrid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M28 0 L56 28 L28 56 L0 28 Z" fill="none" stroke="#6ee7b7" stroke-width="0.9" stroke-opacity="0.14"/>
+      <circle cx="28" cy="28" r="9" fill="none" stroke="#fcd34d" stroke-width="0.8" stroke-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="1440" height="340" fill="url(#bgGrad)"/>
+  <rect width="1440" height="340" fill="url(#islamicGrid)"/>
+  <rect width="1440" height="340" fill="url(#sunHalo)"/>
+
+  <!-- Bulan sabit & bintang -->
+  <g fill="#fde68a" opacity="0.45">
+    <path d="M1260 48 A20 20 0 1 0 1284 72 A15 15 0 1 1 1260 48 Z"/>
+    <circle cx="1296" cy="42" r="2.5"/>
+    <circle cx="880" cy="54" r="2"/>
+    <circle cx="930" cy="36" r="2.5"/>
+  </g>
+
+  <!-- Perbukitan & pepohonan -->
+  <path d="M0 280 Q360 235 760 275 T1440 245 L1440 340 L0 340 Z" fill="#064e3b" opacity="0.8"/>
+  <path d="M0 302 Q520 280 980 305 T1440 288 L1440 340 L0 340 Z" fill="#022c22" opacity="0.9"/>
+
+  <!-- Ilustrasi Siluet Gedung Madrasah & Kubah di Kanan -->
+  <g transform="translate(830, 48)" fill="#34d399" opacity="0.24">
+    <!-- Kubah Tengah -->
+    <path d="M140 118 Q210 24 280 118 Z"/>
+    <rect x="208" y="10" width="4" height="22" fill="#fde68a"/>
+    <circle cx="210" cy="8" r="4.5" fill="#fde68a"/>
+    <!-- Gedung Utama -->
+    <rect x="122" y="118" width="176" height="145" rx="4"/>
+    <!-- Sayap Kiri & Kanan -->
+    <rect x="24" y="150" width="98" height="113" rx="3"/>
+    <polygon points="16,150 73,114 130,150"/>
+    <rect x="298" y="150" width="98" height="113" rx="3"/>
+    <polygon points="290,150 347,114 404,150"/>
+    <!-- Menara -->
+    <rect x="412" y="72" width="30" height="191" rx="3"/>
+    <path d="M409 72 Q427 38 445 72 Z"/>
+    <!-- Jendela Lengkung Bercahaya -->
+    <g fill="#fef3c7" opacity="0.8">
+      <path d="M162 192 L162 156 Q177 142 192 156 L192 192 Z"/>
+      <path d="M228 192 L228 156 Q243 142 258 156 L258 192 Z"/>
+      <path d="M56 212 L56 180 Q70 168 84 180 L84 212 Z"/>
+      <path d="M336 212 L336 180 Q350 168 364 180 L364 212 Z"/>
+    </g>
+  </g>
+</svg>
